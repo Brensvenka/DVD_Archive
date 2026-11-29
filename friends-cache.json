@@ -1335,6 +1335,7 @@
     "lady-bird": 7,
     "le-samourai": 10,
     "le-trou": 10,
+    "legally-blonde": 8,
     "leon-the-professional": 8,
     "life-is-beautiful": 9,
     "lilya-4-ever": 8,
@@ -3184,6 +3185,7 @@
     "fight-club": 6,
     "for-love-and-honor-2007": 6,
     "frances-ha": 8,
+    "future-lasts-forever": 5,
     "good-bye-lenin": 7,
     "good-will-hunting": 7,
     "goodfellas": 7,
@@ -3404,6 +3406,7 @@
     "the-hangover": 7,
     "the-menu-2022": 9,
     "the-odyssey-2026": 9,
+    "the-other-boleyn-girl": 7,
     "the-silence-of-the-lambs": 7,
     "the-stranger-2025-1": 7,
     "the-substance": 7,
@@ -3414,7 +3417,7 @@
     "witches-2024": 8,
     "wonka": 8,
     "wuthering-heights-2026": 7,
-    "you-can-see-everything": 5,
+    "you-can-see-everything": 2,
     "ziazan": 5
    }
   },
@@ -4497,6 +4500,7 @@
     "pirates-of-the-caribbean-dead-mans-chest": 7,
     "pirates-of-the-caribbean-the-curse-of-the-black-pearl": 8,
     "ponyo": 10,
+    "possible-love": 5,
     "predestination": 4,
     "pride-prejudice": 10,
     "prisoners": 10,
@@ -7347,6 +7351,7 @@
     "baby-driver": 6,
     "bao-2018": 8,
     "black-swan": 9,
+    "brokeback-mountain": 8,
     "call-me-by-your-name": 8,
     "cars": 8,
     "cars-2": 9,
@@ -7395,6 +7400,7 @@
     "oh-dear-2010": 6,
     "oppenheimer-2023": 9,
     "parasite-2019": 8,
+    "past-lives": 7,
     "ratatouille": 9,
     "rush-2013": 8,
     "se7en": 9,
@@ -9086,5 +9092,5 @@
    }
   }
  },
- "updated": "2026-11-28"
+ "updated": "2026-11-29"
 }
