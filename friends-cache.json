@@ -849,6 +849,7 @@
     "cinema-paradiso": 8,
     "clue": 8,
     "companion-2025": 7,
+    "coraline": 8,
     "deniz-goktas-olu-deniz": 7,
     "do-not-disturb-2023": 6,
     "eternity-2025-1": 8,
@@ -2622,6 +2623,7 @@
     "the-menu-2022": 8,
     "the-naked-gun": 6,
     "the-naked-gun-2-the-smell-of-fear": 8,
+    "the-naked-gun-from-the-files-of-police-squad": 8,
     "the-purge": 5,
     "the-pursuit-of-happyness": 8,
     "the-revenant-2015": 8,
@@ -2918,6 +2920,7 @@
     "the-night-of": 8,
     "the-old-oak": 8,
     "the-panic-in-needle-park": 6,
+    "the-penguin-2024": 7,
     "the-perks-of-being-a-wallflower": 8,
     "the-piano-teacher": 8,
     "the-royal-tenenbaums": 8,
@@ -3824,6 +3827,7 @@
     "challengers": 10,
     "chimes-at-midnight": 8,
     "chinatown": 10,
+    "christmas-at-the-kringles": 2,
     "cinema-paradiso": 8,
     "citizen-kane": 10,
     "city-of-god": 4,
@@ -4538,6 +4542,7 @@
     "the-father-2020": 9,
     "the-fire-within": 10,
     "the-great-flood-2025": 5,
+    "the-hunchback-soul-of-paris": 3,
     "the-hunger-games": 9,
     "the-hunger-games-catching-fire": 7,
     "the-last-house-2026": 6,
@@ -4719,6 +4724,7 @@
     "mary-and-max": 10,
     "maze-runner-the-scorch-trials": 7,
     "me-before-you": 10,
+    "meet-the-fockers": 8,
     "mid90s": 8,
     "midsommar": 10,
     "misery": 10,
@@ -4875,6 +4881,7 @@
     "walle": 9,
     "we-live-in-time": 10,
     "when-harry-met-sally": 9,
+    "why-him": 8,
     "wild-at-heart": 9,
     "y-tu-mama-tambien": 9,
     "you-can-see-everything": 10,
@@ -6550,6 +6557,9 @@
     "the-hobbit-the-desolation-of-smaug": 7,
     "the-holiday": 8,
     "the-hunger-games": 8,
+    "the-hunger-games-catching-fire": 8,
+    "the-hunger-games-mockingjay-part-1": 7,
+    "the-hunger-games-mockingjay-part-2": 7,
     "the-hunger-games-sunrise-on-the-reaping": 10,
     "the-hunger-games-the-ballad-of-songbirds-snakes": 7,
     "the-intouchables": 8,
@@ -9100,5 +9110,5 @@
    }
   }
  },
- "updated": "2026-11-30"
+ "updated": "2026-12-01"
 }
