@@ -1481,6 +1481,7 @@
     "the-thing": 10,
     "the-truman-show": 9,
     "the-wolf-of-wall-street": 8,
+    "the-woman-has-no-name": 6,
     "there-will-be-blood": 8,
     "time-to-love": 7,
     "titanic-1997": 8,
@@ -2286,6 +2287,7 @@
     "2012": 7,
     "500-days-of-summer": 8,
     "8-mile": 8,
+    "a-way-in": 10,
     "alien": 9,
     "aliens": 9,
     "all-quiet-on-the-western-front-2022": 9,
@@ -4700,6 +4702,7 @@
     "jack-and-jill": 8,
     "jackie-brown": 10,
     "jennifers-body": 10,
+    "jingle-all-the-way": 8,
     "jumanji": 10,
     "jurassic-park": 10,
     "kikis-delivery-service": 10,
@@ -4725,6 +4728,7 @@
     "maze-runner-the-scorch-trials": 7,
     "me-before-you": 10,
     "meet-the-fockers": 8,
+    "meet-the-parents": 9,
     "mid90s": 8,
     "midsommar": 10,
     "misery": 10,
@@ -4801,6 +4805,7 @@
     "star-wars": 10,
     "star-wars-episode-iii-revenge-of-the-sith": 10,
     "stay": 9,
+    "stepmom": 9,
     "strange-darling": 9,
     "superbad": 10,
     "tarzan": 10,
@@ -5722,6 +5727,7 @@
     "superbad": 7,
     "supergirl-2026": 5,
     "sweating-soil": 8,
+    "taksim-holdem": 5,
     "takva-a-mans-fear-of-god": 8,
     "tangerine": 7,
     "tangerines": 9,
@@ -6424,6 +6430,7 @@
     "gifted-2017": 6,
     "gladiator-2000": 10,
     "gone-girl": 9,
+    "good-luck-have-fun-dont-die": 7,
     "happy-feet": 8,
     "head-on-2004": 8,
     "hereditary": 9,
@@ -6579,6 +6586,7 @@
     "the-squid-and-the-whale": 7,
     "the-substance": 9,
     "the-thing": 9,
+    "the-thing-2011": 6,
     "the-tomorrow-war": 8,
     "the-whale-2022": 6,
     "titanic-1997": 8,
@@ -9110,5 +9118,5 @@
    }
   }
  },
- "updated": "2026-12-01"
+ "updated": "2026-12-02"
 }
