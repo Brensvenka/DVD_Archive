@@ -851,6 +851,7 @@
     "clue": 8,
     "companion-2025": 7,
     "coraline": 8,
+    "crossing-2024": 7,
     "deniz-goktas-olu-deniz": 7,
     "do-not-disturb-2023": 6,
     "eternity-2025-1": 8,
@@ -4853,6 +4854,7 @@
     "the-menu-2022": 10,
     "the-neverending-story": 10,
     "the-new-york-ripper": 7,
+    "the-night-before-2015": 10,
     "the-nightmare-before-christmas": 10,
     "the-notebook": 10,
     "the-piano-teacher": 10,
@@ -4886,6 +4888,7 @@
     "victorian-psycho": 9,
     "walle": 9,
     "we-live-in-time": 10,
+    "what-ever-happened-to-baby-jane": 9,
     "when-harry-met-sally": 9,
     "why-him": 8,
     "wild-at-heart": 9,
@@ -4985,6 +4988,7 @@
     "dune-part-two": 9,
     "el-camino-a-breaking-bad-movie": 6,
     "eyes-wide-shut": 9,
+    "fargo": 7,
     "fig-jam": 7,
     "fight-club": 7,
     "ford-v-ferrari": 6,
@@ -5012,6 +5016,7 @@
     "kill-bill-vol-2": 9,
     "kingdom-of-heaven": 7,
     "kinos-journey": 9,
+    "la-haine": 9,
     "la-la-land": 5,
     "legend-of-the-galactic-heroes-my-conquest-is-the-sea-of-stars": 8,
     "legend-of-the-galactic-heroes-overture-to-a-new-war": 9,
@@ -9122,5 +9127,5 @@
    }
   }
  },
- "updated": "2026-12-03"
+ "updated": "2026-12-04"
 }
