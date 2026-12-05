@@ -3678,6 +3678,8 @@
     "the-fall": 8,
     "the-hangover": 8,
     "the-help": 8,
+    "the-hobbit-an-unexpected-journey": 10,
+    "the-hobbit-the-desolation-of-smaug": 10,
     "the-hundred-foot-journey": 8,
     "the-hunt-2012": 8,
     "the-intouchables": 8,
@@ -4178,6 +4180,7 @@
     "scent-of-a-woman": 4,
     "schindlers-list": 10,
     "scream": 10,
+    "screw-years-eve": 1,
     "se7en": 9,
     "secret-window": 3,
     "send-help": 4,
@@ -4240,6 +4243,7 @@
     "the-boss-baby": 2,
     "the-boy-in-the-striped-pyjamas": 2,
     "the-brutalist": 10,
+    "the-christmas-switch-2026": 1,
     "the-confession-1970": 4,
     "the-conjuring-last-rites": 5,
     "the-conversation": 9,
@@ -4610,6 +4614,7 @@
     "before-sunrise": 10,
     "before-sunset": 10,
     "birdman-or-the-unexpected-virtue-of-ignorance": 9,
+    "black-christmas-2006": 10,
     "black-swan": 9,
     "blade-runner-2049": 5,
     "blue-valentine": 10,
@@ -4714,6 +4719,7 @@
     "kung-fu-panda": 9,
     "la-la-land": 9,
     "lady-bird": 10,
+    "little-fockers": 7,
     "little-miss-sunshine": 10,
     "little-women-2019": 10,
     "lost-highway": 9,
@@ -5446,6 +5452,7 @@
     "dial-m-for-murder": 9,
     "die-hard": 7,
     "dirty-rotten-scoundrels": 8,
+    "distant": 8,
     "district-9": 8,
     "django-unchained": 9,
     "dog-day-afternoon": 9,
@@ -6438,6 +6445,7 @@
     "gladiator-2000": 10,
     "gone-girl": 9,
     "good-luck-have-fun-dont-die": 7,
+    "happening": 8,
     "happy-feet": 8,
     "head-on-2004": 8,
     "hereditary": 9,
@@ -7390,6 +7398,7 @@
     "cars-2": 9,
     "cars-3": 7,
     "charlie-and-the-chocolate-factory": 10,
+    "clashing-through-the-snow": 5,
     "coco-2017": 10,
     "dead-poets-society": 9,
     "delibal": 1,
@@ -9127,5 +9136,5 @@
    }
   }
  },
- "updated": "2026-12-04"
+ "updated": "2026-12-05"
 }
