@@ -851,6 +851,7 @@
     "clue": 8,
     "companion-2025": 7,
     "coraline": 8,
+    "coward-2026": 8,
     "crossing-2024": 7,
     "deniz-goktas-olu-deniz": 7,
     "do-not-disturb-2023": 6,
@@ -2456,6 +2457,7 @@
    "fullRead": "2026-11-26",
    "ratings": {
     "12-angry-men": 10,
+    "2001-a-space-odyssey": 7,
     "a-beautiful-mind": 8,
     "abuk-sabuk-bir-film": 7,
     "after-hours": 9,
@@ -3387,7 +3389,7 @@
     "hair-tie": 6,
     "hamnet": 10,
     "hot-milk-2025": 6,
-    "in-the-family-2017": 6,
+    "in-the-family-2017": 5,
     "la-haine": 6,
     "la-la-land": 10,
     "late-shift-2025": 8,
@@ -4016,6 +4018,7 @@
     "kwaidan": 9,
     "la-bola-negra": 4,
     "la-confidential": 8,
+    "la-gradiva": 6,
     "la-haine": 10,
     "la-jetee": 10,
     "la-la-land": 10,
@@ -4567,6 +4570,7 @@
     "the-lord-of-the-rings-the-fellowship-of-the-ring": 9,
     "the-lord-of-the-rings-the-two-towers": 10,
     "the-pianist": 8,
+    "the-polar-express": 5,
     "the-prestige": 10,
     "the-pursuit-of-happyness": 9,
     "the-seventh-seal": 8,
@@ -4623,6 +4627,7 @@
     "before-sunrise": 10,
     "before-sunset": 10,
     "better-watch-out": 10,
+    "billy-and-mandy-save-christmas": 10,
     "birdman-or-the-unexpected-virtue-of-ignorance": 9,
     "black-christmas-2006": 10,
     "black-swan": 9,
@@ -4659,6 +4664,7 @@
     "easy-a": 10,
     "ebenezer-2026": 6,
     "edward-scissorhands": 10,
+    "eight-crazy-nights": 9,
     "elemental-2023": 6,
     "enola-holmes": 10,
     "eternal-sunshine-of-the-spotless-mind": 10,
@@ -6475,6 +6481,7 @@
     "i-saw-the-sun": 8,
     "ice-age": 10,
     "idiocracy": 5,
+    "in-a-holidaze": 5,
     "in-the-family-2017": 10,
     "in-the-mood-for-love": 8,
     "in-the-tall-grass-2019": 5,
@@ -7433,6 +7440,7 @@
     "fight-club": 9,
     "forgotten-2017": 8,
     "frozen-2013": 6,
+    "hamnet": 10,
     "harry-potter-and-the-chamber-of-secrets": 9,
     "harry-potter-and-the-deathly-hallows-part-1": 8,
     "harry-potter-and-the-deathly-hallows-part-2": 8,
@@ -9160,5 +9168,5 @@
    }
   }
  },
- "updated": "2026-12-07"
+ "updated": "2026-12-08"
 }
