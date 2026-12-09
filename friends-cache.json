@@ -870,6 +870,7 @@
     "killer-joe": 4,
     "kings-row": 6,
     "knives-out-2019": 8,
+    "la-bola-negra": 6,
     "ladies-first-2026": 6,
     "lady-vengeance": 8,
     "leviticus-2026": 8,
@@ -1114,6 +1115,7 @@
     "undertone-2025": 6,
     "welcome-to-the-dollhouse": 7,
     "x-men": 6,
+    "x2": 6,
     "yiya-murano-death-at-tea-time": 5
    }
   },
@@ -3911,6 +3913,7 @@
     "fantastic-mr-fox": 8,
     "fargo": 10,
     "fast-five": 7,
+    "fatherland-2026": 5,
     "ferrari-2023": 10,
     "fight-club": 9,
     "finding-dory": 6,
@@ -3942,6 +3945,7 @@
     "gravity-2013": 8,
     "green-book": 2,
     "green-street-hooligans": 6,
+    "gremlins": 9,
     "ha-chan-shake-your-booty": 5,
     "hamnet": 4,
     "hannibal": 4,
@@ -4488,6 +4492,7 @@
     "hotel-transylvania-transformania": 1,
     "how-to-lose-a-guy-in-10-days": 8,
     "ice-age": 8,
+    "in-the-family-2017": 8,
     "in-the-mood-for-love": 8,
     "incendies": 8,
     "inception": 9,
@@ -5364,6 +5369,7 @@
     "alien": 9,
     "aliens": 8,
     "all-quiet-on-the-western-front-2022": 8,
+    "alone-2008": 4,
     "amadeus": 10,
     "amelie": 2,
     "american-beauty": 9,
@@ -5403,6 +5409,7 @@
     "bardo-false-chronicle-of-a-handful-of-truths": 8,
     "barry-lyndon": 10,
     "basic-instinct": 8,
+    "baskin-2015": 5,
     "batman-begins": 9,
     "beautiful-boy-2018": 7,
     "before-midnight": 9,
@@ -6394,6 +6401,7 @@
     "3-iron": 8,
     "50-50": 6,
     "500-days-of-summer": 8,
+    "a-cinderella-story": 6,
     "a-woman-under-the-influence": 7,
     "aaahh-belinda": 8,
     "adolescence-2025": 7,
@@ -6486,6 +6494,7 @@
     "in-the-mood-for-love": 8,
     "in-the-tall-grass-2019": 5,
     "inception": 10,
+    "infinity-pool": 5,
     "inglourious-basterds": 9,
     "insidious-out-of-the-further": 6,
     "interstellar": 10,
@@ -6542,6 +6551,7 @@
     "parasite-2019": 9,
     "paris-texas": 8,
     "past-lives": 10,
+    "patient-zero": 2,
     "pearl-2022": 8,
     "perfect-blue": 9,
     "perfect-days-2023": 7,
@@ -6573,6 +6583,7 @@
     "sinners-2025": 9,
     "sisu-2022": 7,
     "sisu-road-to-revenge": 7,
+    "slumdog-millionaire": 9,
     "soul-2020": 10,
     "soyut-dsavurumcu-bir-dostlugun-anatomisi": 8,
     "spider-man-into-the-spider-verse": 8,
@@ -8574,6 +8585,7 @@
     "babygirl-2024": 5,
     "back-to-the-future": 8,
     "batman-begins": 10,
+    "beyond-the-hill": 6,
     "birdman-or-the-unexpected-virtue-of-ignorance": 8,
     "black-night-2022": 10,
     "blackkklansman": 6,
@@ -9168,5 +9180,5 @@
    }
   }
  },
- "updated": "2026-12-08"
+ "updated": "2026-12-09"
 }
