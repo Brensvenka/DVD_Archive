@@ -2026,6 +2026,7 @@
     "bee-movie": 6,
     "before-sunrise": 10,
     "before-sunset": 9,
+    "between-2-families": 8,
     "black-swan": 10,
     "blue-valentine": 7,
     "bohemian-rhapsody": 10,
@@ -5946,6 +5947,7 @@
     "walle": 8,
     "we-need-to-talk-about-dilan": 7,
     "wedding-association": 4,
+    "what-remains-2026-3": 5,
     "when-harry-met-sally": 7,
     "wheres-firuze": 7,
     "whiplash-2014": 9,
@@ -6433,6 +6435,7 @@
     "challengers": 7,
     "charlie-and-the-chocolate-factory": 10,
     "children-of-heaven": 8,
+    "chloe": 6,
     "cinderella-2015": 4,
     "cinema-paradiso": 10,
     "close-2022": 8,
@@ -6450,6 +6453,7 @@
     "donnie-darko": 7,
     "dont-let-them-shoot-the-kite": 8,
     "dont-look-up-2021": 6,
+    "drive-me-crazy": 6,
     "drop-dead-gorgeous": 6,
     "dune-2021": 9,
     "easy-a": 6,
@@ -6634,6 +6638,7 @@
     "the-seventh-seal": 9,
     "the-shining": 10,
     "the-silence-of-the-lambs": 10,
+    "the-silenced": 6,
     "the-sixth-sense": 10,
     "the-smurfs": 10,
     "the-squid-and-the-whale": 7,
@@ -7042,6 +7047,7 @@
     "the-departed": 8,
     "the-fall": 10,
     "the-grand-budapest-hotel": 8,
+    "the-grinch": 4,
     "the-holdovers": 9,
     "the-holiday": 8,
     "the-hunger-games-sunrise-on-the-reaping": 8,
@@ -7925,6 +7931,7 @@
     "the-good-the-bad-and-the-ugly": 9,
     "the-grand-budapest-hotel": 6,
     "the-hateful-eight": 5,
+    "the-holiday": 5,
     "the-irishman-2019": 8,
     "the-matrix": 7,
     "the-notebook": 10,
@@ -9180,5 +9187,5 @@
    }
   }
  },
- "updated": "2026-12-09"
+ "updated": "2026-12-10"
 }
