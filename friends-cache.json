@@ -1005,6 +1005,7 @@
     "bugcrush": 6,
     "call-me-by-your-name": 10,
     "casablanca": 6,
+    "clayface": 7,
     "close-2022": 9,
     "companion-2025": 7,
     "conclave": 10,
@@ -2036,6 +2037,7 @@
     "bolt": 8,
     "boyhood": 6,
     "brokeback-mountain": 7,
+    "buddy-2026": 5,
     "bugonia": 7,
     "burning-days": 9,
     "but-muzeyyen-thats-the-deepest-desire": 8,
@@ -3908,6 +3910,7 @@
     "edward-scissorhands": 7,
     "el-camino-a-breaking-bad-movie": 6,
     "elemental-2023": 5,
+    "elf": 9,
     "encounters-at-the-end-of-the-world": 7,
     "eternal-sunshine-of-the-spotless-mind": 8,
     "eternity-2025-1": 4,
@@ -5126,6 +5129,7 @@
     "the-grand-budapest-hotel": 7,
     "the-hunt-2012": 8,
     "the-invention-of-lying": 2,
+    "the-last-samurai": 7,
     "the-lighthouse-2019": 8,
     "the-lord-of-the-rings-the-fellowship-of-the-ring": 5,
     "the-lord-of-the-rings-the-return-of-the-king": 6,
@@ -7437,7 +7441,8 @@
     "the-black-phone": 8,
     "the-devils-advocate": 10,
     "the-grand-budapest-hotel": 1,
-    "the-social-network": 8
+    "the-social-network": 8,
+    "we-live-in-time": 7
    }
   },
   "skywaterrain": {
@@ -9208,5 +9213,5 @@
    }
   }
  },
- "updated": "2026-12-12"
+ "updated": "2026-12-13"
 }
