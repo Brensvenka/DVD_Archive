@@ -648,6 +648,7 @@
     "the-shining": 10,
     "the-substance": 8,
     "the-truman-show": 10,
+    "thunderbolts": 7,
     "titanic-1997": 10,
     "up": 10,
     "vertigo": 10,
@@ -1570,6 +1571,7 @@
     "the-sheep-detectives": 7,
     "the-shining": 10,
     "tokyo-godfathers": 7,
+    "two-of-us-2019": 8,
     "v-for-vendetta": 10,
     "vanilla-sky": 10,
     "verity-2026": 6,
@@ -2572,6 +2574,7 @@
     "parasite-2019": 10,
     "pardon": 10,
     "perfect-blue": 8,
+    "poison-2023": 8,
     "primal-fear": 8,
     "prisoners": 7,
     "project-hail-mary": 10,
@@ -2641,7 +2644,8 @@
     "the-masked-gang-iraq": 9,
     "the-matrix": 8,
     "the-menu-2022": 8,
-    "the-mountain-2012": 7,
+    "the-mountain-2012": 6,
+    "the-mountain-ii": 5,
     "the-naked-gun": 6,
     "the-naked-gun-2-the-smell-of-fear": 8,
     "the-naked-gun-from-the-files-of-police-squad": 8,
@@ -5945,6 +5949,7 @@
     "threads": 8,
     "three-monkeys": 7,
     "time-to-love": 6,
+    "times-and-winds": 9,
     "titanic-1997": 8,
     "toss-up": 6,
     "tosun-pasha": 6,
@@ -6696,7 +6701,8 @@
     "whiplash-2014": 8,
     "whisper-if-i-forget": 8,
     "wonka": 10,
-    "zodiac": 8
+    "zodiac": 8,
+    "zola": 6
    }
   },
   "nzzn": {
@@ -7031,7 +7037,7 @@
     "how-to-lose-a-guy-in-10-days": 8,
     "howls-moving-castle": 9,
     "its-complicated": 5,
-    "jane-austen-wrecked-my-life": 6,
+    "jane-austen-wrecked-my-life": 5,
     "knives-out-2019": 8,
     "la-belle-epoque-2019": 10,
     "la-la-land": 10,
@@ -8768,6 +8774,7 @@
     "rear-window": 10,
     "reservoir-dogs": 10,
     "rush-2013": 9,
+    "salvation-2026": 8,
     "scarface-1983": 8,
     "se7en": 10,
     "sentimental-value-2025": 8,
@@ -9226,5 +9233,5 @@
    }
   }
  },
- "updated": "2026-12-14"
+ "updated": "2026-12-15"
 }
