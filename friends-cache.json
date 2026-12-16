@@ -573,6 +573,7 @@
     "adolescence-2025": 9,
     "aftersun": 10,
     "all-quiet-on-the-western-front-2022": 7,
+    "avengers-doomsday": 6,
     "ayla-the-daughter-of-war": 8,
     "babylon-2022": 8,
     "back-to-the-future": 10,
@@ -4364,6 +4365,7 @@
     "the-northman": 9,
     "the-notebook": 5,
     "the-odyssey-2026": 10,
+    "the-only-living-pickpocket-in-new-york": 6,
     "the-panic-in-needle-park": 6,
     "the-passion-of-joan-of-arc": 10,
     "the-phoenician-scheme": 3,
@@ -4626,6 +4628,7 @@
     "a-garfield-christmas": 9,
     "a-ghost-story-2017": 10,
     "a-nightmare-on-elm-street": 10,
+    "a-very-solar-holiday-opposites-special": 9,
     "about-time": 10,
     "after-hours": 8,
     "aftersun": 9,
@@ -5016,6 +5019,7 @@
     "500-days-of-summer": 1,
     "8-mile": 3,
     "a-clockwork-orange": 9,
+    "a-short-film-about-killing": 10,
     "alone-2008": 6,
     "amelie": 8,
     "american-psycho": 6,
@@ -5043,6 +5047,7 @@
     "dune-2021": 7,
     "dune-part-two": 9,
     "el-camino-a-breaking-bad-movie": 6,
+    "ex-machina-2015": 6,
     "eyes-wide-shut": 9,
     "fargo": 7,
     "fig-jam": 7,
@@ -5128,6 +5133,7 @@
     "tetsuo-the-iron-man": 8,
     "the-basketball-diaries": 4,
     "the-batman": 8,
+    "the-canterbury-tales": 9,
     "the-curious-case-of-benjamin-button": 6,
     "the-dark-knight": 6,
     "the-dark-knight-rises": 4,
@@ -5483,6 +5489,7 @@
     "cinema-paradiso": 9,
     "citizen-kane": 8,
     "city-of-god": 8,
+    "clayface": 7,
     "close-2022": 9,
     "close-up": 10,
     "clouds-of-may": 6,
@@ -7928,6 +7935,7 @@
     "paris-13th-district": 5,
     "paris-texas": 8,
     "persepolis": 7,
+    "ponette": 8,
     "poor-things-2023": 5,
     "pride-prejudice": 9,
     "pulp-fiction": 7,
@@ -9233,5 +9241,5 @@
    }
   }
  },
- "updated": "2026-12-15"
+ "updated": "2026-12-16"
 }
