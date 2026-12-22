@@ -1392,6 +1392,7 @@
     "pearl-2022": 7,
     "perfect-blue": 10,
     "perfect-days-2023": 7,
+    "persepolis": 9,
     "persona": 8,
     "pirates-of-the-caribbean-dead-mans-chest": 7,
     "pirates-of-the-caribbean-the-curse-of-the-black-pearl": 7,
@@ -2062,6 +2063,7 @@
     "do-not-disturb-2023": 7,
     "drop-2025": 7,
     "dune-2021": 8,
+    "dune-part-two": 9,
     "easy-a": 10,
     "eternal-sunshine-of-the-spotless-mind": 6,
     "everything-everywhere-all-at-once": 9,
@@ -4362,6 +4364,7 @@
     "the-invisible-guest": 4,
     "the-invisible-man-2020": 8,
     "the-irishman-2019": 10,
+    "the-irony-of-fate-or-enjoy-your-bath": 10,
     "the-killer-inside-me-2010": 2,
     "the-king-2019": 4,
     "the-king-of-comedy": 9,
@@ -5803,6 +5806,7 @@
     "remedy-1983": 7,
     "requiem-for-a-dream": 8,
     "reservoir-dogs": 7,
+    "resident-evil-2026": 7,
     "revenge-of-the-snakes": 9,
     "rocky": 7,
     "rope": 7,
@@ -6523,6 +6527,7 @@
     "chloe": 6,
     "cinderella-2015": 4,
     "cinema-paradiso": 10,
+    "clashing-through-the-snow": 5,
     "close-2022": 8,
     "clue": 9,
     "coherence": 8,
@@ -7126,6 +7131,7 @@
     "ratatouille": 10,
     "remarkably-bright-creatures": 7,
     "sense-and-sensibility-2026": 8,
+    "sicario-2015": 7,
     "sidewalls": 10,
     "skyfall": 8,
     "sound-of-metal": 9,
@@ -7330,7 +7336,8 @@
     "dirty-dancing": 8,
     "donnie-darko": 10,
     "dune-2021": 8,
-    "dune-part-two": 8,
+    "dune-part-three": 8,
+    "dune-part-two": 9,
     "dunkirk-2017": 5,
     "el-camino-a-breaking-bad-movie": 8,
     "ella-enchanted": 7,
@@ -9301,5 +9308,5 @@
    }
   }
  },
- "updated": "2026-12-21"
+ "updated": "2026-12-22"
 }
