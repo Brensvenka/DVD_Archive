@@ -203,6 +203,7 @@
     "arif-v-216": 3,
     "arog": 7,
     "at-the-bar": 7,
+    "avengers-doomsday": 8,
     "ayla-the-daughter-of-war": 7,
     "baby-driver": 7,
     "batman-begins": 8,
@@ -2242,6 +2243,7 @@
     "challengers": 9,
     "drive-2011": 7,
     "dune-2021": 8,
+    "dune-part-three": 7,
     "dune-part-two": 10,
     "eternal-sunshine-of-the-spotless-mind": 8,
     "f1": 8,
@@ -3618,7 +3620,8 @@
     "uncut-gems": 4,
     "vizontele": 6,
     "when-i-saw-you": 4,
-    "winter-sleep": 8
+    "winter-sleep": 8,
+    "yellow-letters": 8
    }
   },
   "iknowtheand": {
@@ -3999,6 +4002,8 @@
     "hereditary": 10,
     "high-and-low": 10,
     "hit-the-road-2021": 7,
+    "home-alone": 8,
+    "home-alone-2-lost-in-new-york": 8,
     "house-of-wax-2005": 9,
     "how-to-lose-a-guy-in-10-days": 3,
     "how-to-rob-a-bank-2026": 1,
@@ -4704,6 +4709,7 @@
     "castle-in-the-sky": 9,
     "challengers": 9,
     "charlie-and-the-chocolate-factory": 10,
+    "christmas-evil": 8,
     "christmas-with-the-kranks": 10,
     "clayface": 9,
     "coco-2017": 10,
@@ -4778,6 +4784,7 @@
     "home-alone": 10,
     "home-alone-2-lost-in-new-york": 10,
     "house-on-haunted-hill": 9,
+    "how-the-grinch-stole-christmas-2000": 10,
     "how-to-lose-a-guy-in-10-days": 10,
     "howls-moving-castle": 10,
     "i-am-legend": 10,
@@ -4837,6 +4844,7 @@
     "mulholland-drive": 9,
     "my-neighbor-totoro": 10,
     "mysterious-skin": 10,
+    "national-lampoons-christmas-vacation": 9,
     "nausicaa-of-the-valley-of-the-wind": 10,
     "night-of-the-creeps": 8,
     "nightcrawler": 9,
@@ -4972,6 +4980,7 @@
     "the-witch-2015": 8,
     "the-wolf-of-wall-street": 9,
     "titanic-1997": 10,
+    "tokyo-godfathers": 10,
     "toy-story": 10,
     "toy-story-2": 10,
     "twilight-2008": 10,
@@ -5813,6 +5822,7 @@
     "rope": 7,
     "rush-2013": 9,
     "saban-son-of-saban": 2,
+    "salvation-2026": 7,
     "saving-private-ryan": 8,
     "scarface-1983": 8,
     "scent-of-a-woman": 9,
@@ -5991,6 +6001,7 @@
     "the-usual-suspects": 9,
     "the-vanishing": 7,
     "the-voice-1986": 5,
+    "the-voice-of-hind-rajab": 9,
     "the-wild-boys": 8,
     "the-wild-pear-tree": 10,
     "the-wild-robot": 7,
@@ -6079,6 +6090,7 @@
     "gora": 9,
     "hamnet": 8,
     "how-to-lose-a-guy-in-10-days": 7,
+    "incendies": 10,
     "kill-bill-vol-1": 8,
     "kill-bill-vol-2": 8,
     "knockin-on-heavens-door": 8,
@@ -6514,6 +6526,8 @@
     "before-sunset": 10,
     "between-2-families": 8,
     "big-fish": 10,
+    "bird-box": 7,
+    "bird-box-barcelona": 6,
     "birds-of-prey-and-the-fantabulous-emancipation-of-one-harley-quinn": 6,
     "black-swan": 10,
     "blue-jasmine": 6,
@@ -6645,6 +6659,7 @@
     "napoleon-dynamite": 6,
     "night-on-earth": 8,
     "nikita": 7,
+    "notting-hill": 7,
     "obsession-2025": 8,
     "olmus-bir-kadnn-mektuplar": 5,
     "one-flew-over-the-cuckoos-nest": 10,
@@ -8070,6 +8085,7 @@
     "vanilla-sky": 6,
     "vertigo": 9,
     "voicemails-for-isabelle": 5,
+    "whats-left-of-you": 10,
     "when-harry-met-sally": 8,
     "while-you-were-sleeping": 8,
     "winter-sleep": 7,
@@ -9314,5 +9330,5 @@
    }
   }
  },
- "updated": "2026-12-23"
+ "updated": "2026-12-24"
 }
