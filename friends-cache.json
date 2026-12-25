@@ -3917,6 +3917,7 @@
     "despicable-me-2": 5,
     "dial-m-for-murder": 10,
     "die-hard": 10,
+    "die-hard-2": 10,
     "district-9": 7,
     "django-unchained": 9,
     "dog-day-afternoon": 9,
@@ -4041,6 +4042,7 @@
     "joint-security-area": 10,
     "jojo-rabbit": 7,
     "joker-2019": 2,
+    "josephine-2026": 7,
     "judgment-at-nuremberg": 7,
     "jumanji-the-next-level": 5,
     "jumanji-welcome-to-the-jungle": 7,
@@ -5639,6 +5641,7 @@
     "i-am-legend": 7,
     "i-daniel-blake": 8,
     "i-origins": 7,
+    "i-play-rocky": 8,
     "i-saw-the-sun": 8,
     "i-swear": 8,
     "i-want-your-sex": 1,
@@ -5818,7 +5821,7 @@
     "reservoir-dogs": 7,
     "resident-evil-2026": 7,
     "revenge-of-the-snakes": 9,
-    "rocky": 7,
+    "rocky": 8,
     "rope": 7,
     "rush-2013": 9,
     "saban-son-of-saban": 2,
@@ -6056,6 +6059,7 @@
     "world-war-z": 5,
     "y-tu-mama-tambien": 8,
     "yahsi-bat": 9,
+    "yellow-letters": 7,
     "zodiac": 8,
     "zubuk": 8
    }
@@ -7128,6 +7132,7 @@
     "lady-bird": 10,
     "leviticus-2026": 8,
     "life-2023": 6,
+    "lilo-stitch": 8,
     "little-miss-sunshine": 8,
     "little-women-2019": 10,
     "lost-in-translation": 7,
@@ -7981,6 +7986,7 @@
     "knives-out-2019": 7,
     "kolpacino": 7,
     "kolpacino-bomb": 6,
+    "kramer-vs-kramer": 7,
     "kutsal-damacana": 6,
     "kutsal-damacana-2-itmen": 6,
     "la-haine": 8,
@@ -9330,5 +9336,5 @@
    }
   }
  },
- "updated": "2026-12-24"
+ "updated": "2026-12-25"
 }
