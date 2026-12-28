@@ -2526,6 +2526,7 @@
     "escape-from-la": 8,
     "escape-from-new-york": 8,
     "everythings-gonna-be-great": 8,
+    "eyes-wide-shut": 9,
     "fantastic-mr-fox": 10,
     "fargo": 10,
     "fight-club": 9,
@@ -3125,6 +3126,7 @@
     "heretic-2024": 6,
     "hit-the-road-2021": 7,
     "how-to-lose-a-guy-in-10-days": 8,
+    "in-the-family-2017": 8,
     "interstellar": 8,
     "jennifers-body": 5,
     "kill-bill-vol-1": 9,
@@ -4491,6 +4493,7 @@
     "walle": 7,
     "warcraft": 1,
     "we-live-in-time": 5,
+    "werwulf": 8,
     "what-ever-happened-to-baby-jane": 8,
     "when-harry-met-sally": 8,
     "whiplash-2014": 10,
@@ -5404,6 +5407,7 @@
     "haikyu-the-dumpster-battle": 10,
     "it-follows": 2,
     "jujutsu-kaisen-0": 9,
+    "kill-boksoon": 6,
     "leon-the-professional": 8,
     "like-stars-on-earth": 9,
     "longlegs": 1,
@@ -5487,7 +5491,7 @@
     "asterix-at-the-olympic-games": 5,
     "asterix-obelix-mission-cleopatra": 5,
     "at-the-bar": 7,
-    "autumn": 9,
+    "autumn": 10,
     "autumn-sonata": 10,
     "av-the-hunt": 2,
     "avatar": 8,
@@ -5617,6 +5621,7 @@
     "fractured-2020": 6,
     "frances-ha": 6,
     "frankenstein-2025": 7,
+    "from-a-night-porters-point-of-view": 7,
     "from-the-village-to-the-city": 5,
     "fury-2014": 7,
     "gattaca": 7,
@@ -5836,6 +5841,8 @@
     "rocky": 8,
     "rocky-ii": 7,
     "rocky-iii": 7,
+    "rocky-iv": 5,
+    "rocky-v": 2,
     "rope": 7,
     "rush-2013": 9,
     "saban-son-of-saban": 2,
@@ -7145,6 +7152,7 @@
     "jane-austen-wrecked-my-life": 5,
     "knives-out-2019": 8,
     "la-belle-epoque-2019": 10,
+    "la-bola-negra": 8,
     "la-la-land": 10,
     "lady-bird": 10,
     "leviticus-2026": 8,
@@ -9354,5 +9362,5 @@
    }
   }
  },
- "updated": "2026-12-27"
+ "updated": "2026-12-28"
 }
