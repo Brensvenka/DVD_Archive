@@ -2683,6 +2683,7 @@
     "the-water-diviner": 6,
     "the-witch-2015": 7,
     "titanic-1997": 7,
+    "tropic-thunder": 9,
     "twelve-monkeys": 9,
     "uncut-gems": 8,
     "up": 9,
@@ -3377,6 +3378,7 @@
     "the-usual-suspects": 8,
     "the-wild-pear-tree": 8,
     "there-will-be-blood": 10,
+    "those-who-whistle-after-dark": 8,
     "thou-gildst-the-even": 6,
     "three-goodbyes": 2,
     "three-monkeys": 5,
@@ -3764,6 +3766,7 @@
     "10-things-i-hate-about-you": 9,
     "12-angry-men": 10,
     "2-fast-2-furious": 8,
+    "200-cigarettes": 8,
     "2001-a-space-odyssey": 10,
     "2012": 10,
     "28-days-later": 9,
@@ -3792,6 +3795,7 @@
     "all-the-presidents-men": 10,
     "alvin-and-the-chipmunks": 1,
     "amadeus": 8,
+    "ambulance-2022": 6,
     "amelie": 4,
     "american-beauty": 6,
     "american-gangster": 5,
@@ -3944,6 +3948,7 @@
     "el-camino-a-breaking-bad-movie": 6,
     "elemental-2023": 5,
     "elf": 9,
+    "elsinore": 5,
     "encounters-at-the-end-of-the-world": 7,
     "eternal-sunshine-of-the-spotless-mind": 8,
     "eternity-2025-1": 4,
@@ -5709,6 +5714,7 @@
     "la-jetee": 10,
     "la-la-land": 6,
     "lady-bird": 7,
+    "larisa": 9,
     "lawrence-of-arabia": 8,
     "le-samourai": 9,
     "le-trou": 9,
@@ -7502,6 +7508,7 @@
     "stand-by-me": 7,
     "star-wars": 10,
     "strange-way-of-life": 9,
+    "sweet-november": 5,
     "taxi-driver": 6,
     "tenet": 6,
     "the-amazing-spider-man": 10,
@@ -7556,6 +7563,7 @@
     "unacknowledged": 7,
     "v-for-vendetta": 10,
     "walle": 8,
+    "werewolf-2019": 6,
     "whiplash-2014": 9,
     "zodiac": 8,
     "zootopia": 8
@@ -7671,6 +7679,7 @@
     "the-maze-runner": 6,
     "the-nightingale-of-bursa": 4,
     "the-notebook": 7,
+    "the-polar-express": 7,
     "the-shawshank-redemption": 10,
     "the-social-network": 8,
     "the-substance": 4,
@@ -8973,6 +8982,7 @@
     "the-wolf-of-wall-street": 10,
     "there-will-be-blood": 10,
     "thou-gildst-the-even": 8,
+    "three-colours-blue": 6,
     "toll-booth": 7,
     "top-gun-maverick": 6,
     "train-dreams": 10,
@@ -9362,5 +9372,5 @@
    }
   }
  },
- "updated": "2026-12-28"
+ "updated": "2026-12-29"
 }
