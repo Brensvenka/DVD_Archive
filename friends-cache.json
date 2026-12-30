@@ -642,7 +642,7 @@
     "the-boy-and-the-heron": 10,
     "the-devil-wears-prada": 8,
     "the-drama": 7,
-    "the-fantastic-4-first-steps": 5,
+    "the-fantastic-4-first-steps": 6,
     "the-father-2020": 10,
     "the-good-the-bad-and-the-ugly": 10,
     "the-intouchables": 10,
@@ -2484,6 +2484,7 @@
    "ratings": {
     "12-angry-men": 10,
     "2001-a-space-odyssey": 7,
+    "48-hrs": 7,
     "a-beautiful-mind": 8,
     "abuk-sabuk-bir-film": 7,
     "after-hours": 9,
@@ -3963,6 +3964,7 @@
     "fantastic-mr-fox": 8,
     "fargo": 10,
     "fast-five": 7,
+    "fast-furious": 5,
     "fatherland-2026": 5,
     "ferrari-2023": 10,
     "fight-club": 9,
@@ -4128,6 +4130,7 @@
     "memento": 8,
     "memories-of-murder": 10,
     "men-in-black": 5,
+    "miami-blues": 6,
     "miami-vice": 10,
     "mid90s": 2,
     "midsommar": 10,
@@ -4340,7 +4343,7 @@
     "the-elephant-man": 9,
     "the-exorcist": 8,
     "the-fall": 6,
-    "the-fast-and-the-furious-2001": 7,
+    "the-fast-and-the-furious-2001": 8,
     "the-fast-and-the-furious-tokyo-drift": 6,
     "the-fault-in-our-stars": 8,
     "the-favourite": 10,
@@ -4742,6 +4745,7 @@
     "despicable-me": 6,
     "despicable-me-2": 6,
     "die-hard": 10,
+    "dinner-in-america": 10,
     "django-unchained": 9,
     "donnie-darko": 10,
     "drive-2011": 8,
@@ -5597,6 +5601,7 @@
     "donnie-darko": 9,
     "dont-let-them-shoot-the-kite": 7,
     "dont-look-up-2021": 7,
+    "doodlebug": 5,
     "drive-2011": 9,
     "dry-summer": 8,
     "dune-2021": 9,
@@ -9372,5 +9377,5 @@
    }
   }
  },
- "updated": "2026-12-29"
+ "updated": "2026-12-30"
 }
