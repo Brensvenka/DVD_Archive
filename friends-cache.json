@@ -575,7 +575,7 @@
     "adolescence-2025": 9,
     "aftersun": 10,
     "all-quiet-on-the-western-front-2022": 7,
-    "avengers-doomsday": 6,
+    "avengers-doomsday": 5,
     "ayla-the-daughter-of-war": 8,
     "babylon-2022": 8,
     "back-to-the-future": 10,
@@ -705,6 +705,7 @@
     "dont-look-up-2021": 6,
     "drive-2011": 10,
     "dune-2021": 10,
+    "dune-part-three": 8,
     "dune-part-two": 9,
     "dunkirk-2017": 7,
     "enola-holmes": 4,
@@ -3838,6 +3839,7 @@
     "before-midnight": 10,
     "before-sunrise": 10,
     "before-sunset": 10,
+    "better-watch-out": 10,
     "birdman-or-the-unexpected-virtue-of-ignorance": 10,
     "biutiful": 7,
     "black-christmas": 10,
@@ -3965,6 +3967,7 @@
     "fargo": 10,
     "fast-five": 7,
     "fast-furious": 5,
+    "fast-furious-6": 8,
     "fatherland-2026": 5,
     "ferrari-2023": 10,
     "fight-club": 9,
@@ -4733,6 +4736,7 @@
     "christmas-evil": 8,
     "christmas-with-the-kranks": 10,
     "clayface": 9,
+    "club-kid": 10,
     "coco-2017": 10,
     "coherence": 8,
     "companion-2025": 10,
@@ -5660,6 +5664,7 @@
     "high-and-low": 9,
     "hit-the-road-2021": 8,
     "honeyland-2019": 9,
+    "hope-2026": 3,
     "how-to-lose-a-guy-in-10-days": 8,
     "how-to-train-your-dragon": 7,
     "howls-moving-castle": 8,
@@ -7122,6 +7127,7 @@
     "air-2023": 6,
     "amelie": 6,
     "anatomy-of-a-fall": 8,
+    "avengers-doomsday": 4,
     "baby-driver": 7,
     "babygirl-2024": 6,
     "blade-runner-2049": 8,
@@ -9377,5 +9383,5 @@
    }
   }
  },
- "updated": "2026-12-30"
+ "updated": "2026-12-31"
 }
